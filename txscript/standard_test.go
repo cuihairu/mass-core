@@ -510,7 +510,7 @@ func TestPayToStakingAddrScript(t *testing.T) {
 	}
 }
 
-func ExampleWitnessScript() {
+func TestWitnessScriptDemo(t *testing.T) {
 	var address massutil.Address
 	var err error
 
